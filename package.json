@@ -25,7 +25,7 @@
     "@types/node": "^26.6.3",
     "chromatic": "^18.15.3",
     "monocart-coverage-reports": "^3.3.0",
-    "storybook": "^10.6.9",
+    "storybook": "^11.1.2",
     "typescript": "^5.9.3"
   }
 }
